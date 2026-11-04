@@ -80,6 +80,10 @@ footer{padding:50px 0 70px;text-align:center;color:var(--t3);font-size:13px;bord
 @media (max-width:600px){.facts{grid-template-columns:1fr}.wrap{padding:0 16px}nav.top{padding:12px 16px}nav.top a:not(.cta){display:none}section{padding:68px 0}.hero{padding-top:60px}.flow{grid-template-columns:1fr}table{font-size:13px}th,td{padding:10px 8px}.rule{grid-template-columns:1fr;gap:2px}.formula{padding:20px}}
 .glance td:last-child{white-space:nowrap;text-align:right}.glance td:last-child a{color:var(--forest3);text-decoration:none;font-weight:700;font-size:14px}.glance td:last-child a::after{content:" \2192"}
 </style>
+<style>/* no single word left alone on the last line */
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,td,figcaption,blockquote,.lede{text-wrap:pretty}
+</style>
 </head>
 <body>
 <nav class="top"><a href="./"><img src="brand/cardright-logo.svg" alt="CardRight"></a><span class="sp"></span><a href="#insight">Insight</a><a href="#how">How it works</a><a href="#results">Results</a><a href="https://github.com/murtuzabuilds/cardright">Code</a><a class="cta" href="./">Try it</a></nav>
@@ -241,7 +245,7 @@ footer{padding:50px 0 70px;text-align:center;color:var(--t3);font-size:13px;bord
 </div></section>
 
 <section style="background:var(--cream2)"><div class="wrap">
-  <div class="label">If this were a real product</div>
+  <div class="label">Go-to-market</div>
   <h2>How it makes money <em>without selling cards.</em></h2>
   <div class="cols c2">
     <div class="card"><h3>Options I would test</h3><p>A subscription at about $5 a month ($60 a year), below CardPointers (about $72 a year) and MaxRewards Gold ($108 a year), and under a fifth of the $327 Jordan's spending could have kept. Or licensed to banks and credit unions as a feature inside their own app, where helping customers use the bank's cards well improves retention.</p></div>
@@ -305,5 +309,9 @@ function draw(t) { c.clearRect(0, 0, W, H);
   if (!reduce) requestAnimationFrame(draw); }
 size(); addEventListener('resize', size); requestAnimationFrame(draw);
 </script>
+<script>/* keep the last two words of a paragraph, cell or heading together, so no single word sits alone on the last line */
+(function(){var run=function(){document.querySelectorAll('p,li,dd,td,figcaption,blockquote,h2,h3').forEach(function(e){if(e.closest('svg,pre,code,[contenteditable]'))return;var w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),n,last=null;while(n=w.nextNode()){if(/\S/.test(n.textContent))last=n}
+if(!last||(e.textContent||'').trim().split(/\s+/).length<4)return;var t=last.textContent,m=t.match(/^([\s\S]*?)(\S+) (\S+\s*)$/);if(m&&(m[2]+m[3]).trim().length<=24)last.textContent=m[1]+m[2]+' '+m[3];});};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();addEventListener('load',function(){run();setTimeout(run,1500);});})();</script>
 </body>
 </html>
