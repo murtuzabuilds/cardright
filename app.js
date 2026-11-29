@@ -105,7 +105,7 @@ function lineChart(R) {
   const last = months[11];
   return `<div class="keyline"><span><i style="background:var(--c-card)"></i>With CardRight</span><span><i style="background:var(--c-act)"></i>What actually happened</span></div>
   <div class="chart" id="lc"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Money kept over the year, cumulative">
-    ${ticks.map(v => `<line x1="${L}" x2="${W - Rr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 0 ? '#BFB6A2' : '#EAE3D3'}" stroke-width="1"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="#7A877F" font-family="JetBrains Mono">${m0(v)}</text>`).join('')}
+    ${ticks.map(v => `<line x1="${L}" x2="${W - Rr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 0 ? '#BFB6A2' : '#EAE3D3'}" stroke-width="1"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="#7A877F" font-family="Plus Jakarta Sans, sans-serif">${m0(v)}</text>`).join('')}
     ${months.map((mo, i) => i % 2 === 0 ? `<text x="${X(i)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#7A877F">${mo.label}</text>` : '').join('')}
     <path d="${path('cb')}" fill="none" stroke="#2E8B62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="${path('ca')}" fill="none" stroke="#3F7FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
