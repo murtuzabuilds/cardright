@@ -89,7 +89,7 @@ p,li,dd,td,figcaption,blockquote,.lede{text-wrap:pretty}
 <nav class="top"><a href="./"><img src="brand/cardright-logo.svg" alt="CardRight"></a><span class="sp"></span><a href="#insight">Insight</a><a href="#how">How it works</a><a href="#results">Results</a><a href="https://github.com/murtuzabuilds/cardright">Code</a><a class="cta" href="./">Try it</a></nav>
 
 <header class="hero"><canvas id="cards" aria-hidden="true"></canvas><div class="wrap">
-  <div class="eyebrow">Case study · Concept product · Fintech</div>
+  <div class="eyebrow">Case study · Personal product · Fintech</div>
   <h1>The card that pays you most is not always the one that <em>leaves you the most.</em></h1>
   <p class="lede">CardRight replays your last year of spending through your real cards, shows where money leaked to interest and fees, and ranks the moves worth making: which balance to stop adding to, which card earns its annual fee and which to cancel. At the register, it names the card that leaves you the most, not the one that pays the most points.</p>
   <div class="btns"><a class="btn p" href="./">Try the live app</a><a class="btn" href="https://github.com/murtuzabuilds/cardright">Read the code</a></div>
@@ -111,7 +111,7 @@ p,li,dd,td,figcaption,blockquote,.lede{text-wrap:pretty}
     <tr><td><b>Decisions</b></td><td>Score every option on money kept, not points. The model only names a store's category; plain math picks the card.</td><td><a href="#decision">The decision</a></td></tr>
     <tr><td><b>Evidence</b></td><td>17 of 18 unfamiliar stores categorized right against 10 for rules alone. A replayed year shows a "5% card" losing $702.</td><td><a href="#results">Results</a></td></tr>
     <tr><td><b>What is proven</b></td><td>Proven: the money-kept math and the store categories work on test data. Heard in five conversations: missed rewards are a small annoyance, while which balance to pay, whether a card is worth keeping and avoiding fees matter more. Still assumed: that people would pay, or get it through their bank.</td><td><a href="#assumptions">Assumptions</a></td></tr>
-    <tr><td><b>Next step</b></td><td>Bring the yearly value check and keep or cancel forward, and test them with people who carry three or more cards. No users yet.</td><td><a href="#assumptions">Assumptions</a></td></tr>
+    <tr><td><b>Next step</b></td><td>Bring the yearly value check and keep or cancel forward, and test them with people who carry three or more cards.</td><td><a href="#assumptions">Assumptions</a></td></tr>
   </tbody></table>
 </div></section>
 
@@ -141,7 +141,7 @@ p,li,dd,td,figcaption,blockquote,.lede{text-wrap:pretty}
 <section id="assumptions"><div class="wrap">
   <div class="label">Assumptions</div>
   <h2>What I am assuming, <em>and how I would test it.</em></h2>
-  <p class="big">CardRight is a personal project with no users yet. These are the bets it rests on, the first test for each, and the result that would change it.</p>
+  <p class="big">CardRight is a personal project. These are the bets it rests on, the first test for each, and the result that would change it.</p>
   <table><thead><tr><th>Assumption</th><th>How I would test it</th><th>What would change my mind</th></tr></thead><tbody>
     <tr><td><b>People with several cards mostly use one favorite.</b></td><td>Ten people with three or more cards go through last month's purchases with me, and we count how many went on a card that kept less.</td><td>Most already route their spending well. Then the value is in the yearly plan and fee checks, not the checkout answer.</td></tr>
     <tr><td><b>People who carry a balance will act on "avoid interest" over "earn more points".</b></td><td>Show eight people who carry a balance both recommendations for the same purchase, and ask which they would follow at the register.</td><td>They pick points anyway. Then the interest warning needs a different form, such as a monthly total, not a per-purchase line.</td></tr>
@@ -233,7 +233,7 @@ p,li,dd,td,figcaption,blockquote,.lede{text-wrap:pretty}
 <section><div class="wrap">
   <div class="label">Success metrics</div>
   <h2>How I would know <em>it works.</em></h2>
-  <p class="big">Targets for a first pilot with 30 people who carry three or more cards. These are goals, not results. <b>The pilot's one goal:</b> people keep more money at checkout without having to think about it. The measures below show whether it happened.</p>
+  <p class="big">Targets for a first pilot with 30 people who carry three or more cards. <b>The pilot's one goal:</b> people keep more money at checkout without having to think about it.</p>
   <table><thead><tr><th>Metric</th><th>Role</th><th>Target</th><th>Why this number</th></tr></thead><tbody>
     <tr><td><b>Dollars kept per person per year, against their old habit</b></td><td>North star</td><td>$100 or more, median</td><td>Below that, it is not worth building a habit around.</td></tr>
     <tr><td><b>Checkout answers followed</b></td><td>Adoption</td><td>7 in 10</td><td>An answer people ignore earns nothing.</td></tr>
@@ -276,7 +276,7 @@ p,li,dd,td,figcaption,blockquote,.lede{text-wrap:pretty}
   <p class="big" style="font-size:17px;margin-top:22px"><b>The cheaper test I would run first.</b> I built CardRight before testing it with users. The smaller first test would have been a spreadsheet: ten people's last month of purchases, worked through by hand to see what the right card would have kept. If most leave less than $50 a year on the table, the app is not worth building. It is still the first thing I would run now.</p>
 </div></section>
 
-<footer>CardRight is a concept product designed and built by Murtuza. It is an independent project, not affiliated with, sponsored by or endorsed by any bank, card issuer or merchant named. Card and merchant names are trademarks of their owners. Card terms are as publicly listed on 1 October 2026 and change often. The three people and their spending are fictional. Not financial advice.<br><a href="./">Live app</a> · <a href="./?v=sources">Sources</a> · <a href="https://github.com/murtuzabuilds/cardright">Code</a></footer>
+<footer>CardRight is a product designed and built by Murtuza. It is an independent project, not affiliated with, sponsored by or endorsed by any bank, card issuer or merchant named. Card and merchant names are trademarks of their owners. Card terms are as publicly listed on 1 October 2026 and change often. The three people and their spending are sample profiles. Not financial advice.<br><a href="./">Live app</a> · <a href="./?v=sources">Sources</a> · <a href="https://github.com/murtuzabuilds/cardright">Code</a></footer>
 
 <script type="module">
 import { replay, evalTerms, evalMerchants, evalMerchantsModel, FACTS, PEOPLE, CARDS } from './src/index.js';

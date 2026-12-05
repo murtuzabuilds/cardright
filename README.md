@@ -5,7 +5,7 @@
 
 ![CardRight recommending a card at checkout](docs/pay-jordan.webp)
 
-CardRight is a concept product I designed and built. It replays a year of spending through your real cards, shows where money leaked to interest and fees, and ranks the moves worth making, including which card earns its annual fee. At checkout it names the card that leaves you the most, not the one that pays the most points. It runs on 15 real cards as a test set.
+CardRight is a product I designed and built. It replays a year of spending through your real cards, shows where money leaked to interest and fees, and ranks the moves worth making, including which card earns its annual fee. At checkout it names the card that leaves you the most, not the one that pays the most points. It runs on 15 real cards as a test set.
 
 ## Why I built it
 
@@ -49,7 +49,7 @@ The rules that change the answer at a real checkout are modelled too:
 - Paying federal taxes by card costs 1.75% through an IRS-approved processor.
 - Rotating 5% categories on Freedom Flex and Discover only pay in quarters you activate.
 
-The three people and their spending are fictional. Their budgets are sized from the BLS Consumer Expenditure Survey.
+The three people and their spending are sample profiles. Their budgets are sized from the BLS Consumer Expenditure Survey.
 
 ## What's in the app
 
@@ -101,7 +101,7 @@ Plain JavaScript, no dependencies, all in `src/` and tested.
 | File | What it does |
 |---|---|
 | `cards.js` | Fifteen real cards (13 credit, 2 debit) with their terms, check date and sources, plus the bank transfer option |
-| `people.js` | Three fictional people holding real cards, and a deterministic year of spending for each |
+| `people.js` | Three sample people holding real cards, and a deterministic year of spending for each |
 | `merchants.js` | Real merchants, which networks they accept and how they are categorised, plus a classifier that reports confidence |
 | `optimize.js` | The net value engine: one purchase in, every way to pay scored with each term shown |
 | `replay.js` | Reruns a year three ways (actual, smart, best) to split losses by cause |

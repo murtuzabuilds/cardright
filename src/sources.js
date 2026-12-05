@@ -44,4 +44,4 @@ export const QUIRKS = [
   { text: 'American Express Blue Cash Preferred counts taxis, rideshare, parking, tolls, trains and buses as transit.', source: 'American Express', url: 'https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/' },
 ];
 
-export const DISCLAIMER = 'CardRight is an independent concept project. It is not affiliated with, sponsored by or endorsed by any bank, card issuer or merchant named. Card and merchant names are trademarks of their owners. Card terms are as publicly listed on 1 October 2026 and change often, so check with the issuer before deciding. The three people and their spending are fictional. This is not financial advice.';
+export const DISCLAIMER = 'CardRight is an independent concept project. It is not affiliated with, sponsored by or endorsed by any bank, card issuer or merchant named. Card and merchant names are trademarks of their owners. Card terms are as publicly listed on 1 October 2026 and change often, so check with the issuer before deciding. The three people and their spending are sample profiles. This is not financial advice.';
