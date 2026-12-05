@@ -117,7 +117,7 @@ npm run eval   # the results tables, including the model row
 npx serve .    # open the app
 ```
 
-Unfamiliar merchants are read by a real model (`src/model.js`): gpt-oss-120b on Groq, called through the same Cloudflare Worker and key as Umbra (`POST /category`, in the Umbra repository's `worker/`). The model only names a category from CardRight's fixed list; it never sees a card or a balance and never picks a card. Known merchants and the one-tap examples never call it, and if it is slow or down the app uses its name rules and says so. The fine-print reader is still a transparent rule-based stand-in; in a real product a model would fill the same output shape, a person would approve each card's rules, and the decision would stay with the fixed, tested math.
+Unfamiliar merchants are read by a real model (`src/model.js`): gpt-oss-120b on Groq, called through the same Cloudflare Worker and key as Umbra (`POST /category`, in the Umbra repository's `worker/`). The model only names a category from CardRight's fixed list; it never sees a card or a balance and never picks a card. Known merchants and the one-tap examples never call it, and if it is slow or down the app uses its name rules and says so. The fine-print reader is a transparent rule-based reader today; a model can fill the same output shape next, a person would approve each card's rules, and the decision would stay with the fixed, tested math.
 
 CardRight is an independent concept project. It is not affiliated with, sponsored by or endorsed by any bank, card issuer or merchant named. Card and merchant names are trademarks of their owners. Card terms change often, so check with the issuer before deciding. Not financial advice.
 
